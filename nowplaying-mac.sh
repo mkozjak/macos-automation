@@ -6,7 +6,7 @@ TIMEOUT=10
 TEMP_IMAGE="/tmp/nowplaying_artwork.jpg"
 SENDER="com.apple.finder"
 ALERTER="/opt/homebrew/bin/alerter"
-FINDER_ICON="/opt/dev/github.com/mkozjak/bettertouchtool/assets/finder.webp"
+FINDER_ICON="${SCRIPT_DIR}/assets/finder.webp"
 
 # Function to decode and save artwork
 save_artwork() {
